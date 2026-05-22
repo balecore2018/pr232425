@@ -1,0 +1,9 @@
+com.example.uicomponents.UIComponents-pngs-0 C:\Users\balecore\AndroidStudioProjects\232425\UIComponents\build\generated\res\pngs\debug
+com.example.uicomponents.UIComponents-updated_navigation_xml-1 C:\Users\balecore\AndroidStudioProjects\232425\UIComponents\build\generated\updated_navigation_xml\debug
+com.example.uicomponents.UIComponents-mergeDebugResources-2 C:\Users\balecore\AndroidStudioProjects\232425\UIComponents\build\intermediates\incremental\debug\mergeDebugResources\merged.dir
+com.example.uicomponents.UIComponents-mergeDebugResources-3 C:\Users\balecore\AndroidStudioProjects\232425\UIComponents\build\intermediates\incremental\debug\mergeDebugResources\stripped.dir
+com.example.uicomponents.UIComponents-debug-4 C:\Users\balecore\AndroidStudioProjects\232425\UIComponents\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.uicomponents.UIComponents-debug-5 C:\Users\balecore\AndroidStudioProjects\232425\UIComponents\build\intermediates\packaged_res\debug\packageDebugResources
+com.example.uicomponents.UIComponents-debug-6 C:\Users\balecore\AndroidStudioProjects\232425\UIComponents\src\debug\res
+com.example.uicomponents.UIComponents-main-7 C:\Users\balecore\AndroidStudioProjects\232425\UIComponents\src\main\res
+gradleHome-0 C:\Users\balecore\.gradle

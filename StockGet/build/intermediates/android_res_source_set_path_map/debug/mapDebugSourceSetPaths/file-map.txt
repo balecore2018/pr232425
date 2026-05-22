@@ -1,0 +1,9 @@
+com.example.stockget.StockGet-pngs-0 C:\Users\balecore\AndroidStudioProjects\232425\StockGet\build\generated\res\pngs\debug
+com.example.stockget.StockGet-updated_navigation_xml-1 C:\Users\balecore\AndroidStudioProjects\232425\StockGet\build\generated\updated_navigation_xml\debug
+com.example.stockget.StockGet-mergeDebugResources-2 C:\Users\balecore\AndroidStudioProjects\232425\StockGet\build\intermediates\incremental\debug\mergeDebugResources\merged.dir
+com.example.stockget.StockGet-mergeDebugResources-3 C:\Users\balecore\AndroidStudioProjects\232425\StockGet\build\intermediates\incremental\debug\mergeDebugResources\stripped.dir
+com.example.stockget.StockGet-debug-4 C:\Users\balecore\AndroidStudioProjects\232425\StockGet\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.stockget.StockGet-debug-5 C:\Users\balecore\AndroidStudioProjects\232425\StockGet\build\intermediates\packaged_res\debug\packageDebugResources
+com.example.stockget.StockGet-debug-6 C:\Users\balecore\AndroidStudioProjects\232425\StockGet\src\debug\res
+com.example.stockget.StockGet-main-7 C:\Users\balecore\AndroidStudioProjects\232425\StockGet\src\main\res
+gradleHome-0 C:\Users\balecore\.gradle
